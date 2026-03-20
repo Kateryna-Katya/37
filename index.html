@@ -47,54 +47,58 @@
 
 <main>
 <section id="hero" class="hero">
-            <div class="hero__bg">
-                <img src="/img/one.jpg" alt="Consulting Energy" loading="lazy">
+    <div class="hero__bg">
+        <img src="/img/one.jpg" alt="Consulting Energy" loading="lazy">
+    </div>
+    <div class="container hero__container">
+        <div class="hero__content">
+            <div class="hero__badge">
+                <span class="pulse-icon"></span>
+                Выбор бизнеса по всей Европе
             </div>
-            <div class="container hero__container">
-                <div class="hero__content">
-                    <div class="hero__badge">
-                        <span class="pulse-icon"></span>
-                        Платформа года в Европе
-                    </div>
-                    <h1 class="hero__title">
-                        Ваш бизнес заслуживает <br>
-                        <span class="hero__title-accent">
-                            <span class="word-switcher">инноваций</span>
-                        </span>
-                    </h1>
-                    <p class="hero__text">
-                        Переосмыслите подход к развитию с <?= $domainTitle ?>. Мы внедряем AI-инструменты для реальных задач и создаем стратегии роста на базе передовой цифровой инфраструктуры.
-                    </p>
-                    <div class="hero__btns">
-                        <a href="#contact" class="btn btn--primary">
-                            Начать сейчас
-                            <i data-lucide="zap"></i>
-                        </a>
-                        <a href="#insights" class="btn btn--outline">
-                            Узнать детали
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="hero__stats">
-                    <div class="stat-card">
-                        <span class="stat-card__num">98%</span>
-                        <span class="stat-card__label">Точность прогнозов</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-card__num">24/7</span>
-                        <span class="stat-card__label">Экспертная поддержка</span>
-                    </div>
-                </div>
+            <h1 class="hero__title">
+                Откройте новые <br>
+                <span class="hero__title-accent">
+                    <span class="word-switcher">возможности</span>
+                </span>
+            </h1>
+            <p class="hero__text">
+                С
+                <?= $domainTitle ?> выстраивайте устойчивый рост, автоматизируйте ключевые процессы и внедряйте
+                современные AI-решения, которые приносят реальный результат.
+            </p>
+            <div class="hero__btns">
+                <a href="#contact" class="btn btn--primary">
+                    Получить решение
+                    <i data-lucide="zap"></i>
+                </a>
+                <a href="#insights" class="btn btn--outline">
+                    Посмотреть возможности
+                </a>
             </div>
+        </div>
+
+        <div class="hero__stats">
+            <div class="stat-card">
+                <span class="stat-card__num">98%</span>
+                <span class="stat-card__label">Точность аналитики</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-card__num">24/7</span>
+                <span class="stat-card__label">Поддержка специалистов</span>
+            </div>
+        </div>
+    </div>
 </section>
 <section id="approach" class="approach">
     <div class="container">
         <div class="section-header">
-            <span class="section-subtitle">Методология</span>
-            <h2 class="section-title">Решения, которые <span class="text-gradient">меняют правила игры</span></h2>
+            <span class="section-subtitle">Подход</span>
+            <h2 class="section-title">
+                Стратегии, которые <span class="text-gradient">дают преимущество</span>
+            </h2>
             <p class="section-desc">
-                Мы не просто консультируем — мы внедряем передовую цифровую инфраструктуру, которая адаптируется под ваши задачи.
+                Мы создаём и внедряем цифровые решения, которые усиливают бизнес и адаптируются под реальные задачи.
             </p>
         </div>
 
@@ -104,12 +108,12 @@
                 <div class="approach-card__icon">
                     <i data-lucide="search"></i>
                 </div>
-                <h3 class="approach-card__title">Глубокий анализ</h3>
+                <h3 class="approach-card__title">Аналитика и диагностика</h3>
                 <p class="approach-card__text">
-                    Используем AI-инструменты для реальных задач, чтобы оценить перспективы проекта и выявить скрытые точки роста.
+                    Проводим детальный аудит процессов и используем AI для выявления точек роста и скрытых возможностей.
                 </p>
                 <div class="approach-card__footer">
-                    <span>Методология года</span>
+                    <span>Глубокий анализ</span>
                 </div>
             </div>
 
@@ -118,12 +122,12 @@
                 <div class="approach-card__icon">
                     <i data-lucide="layers"></i>
                 </div>
-                <h3 class="approach-card__title">Архитектура стратегии</h3>
+                <h3 class="approach-card__title">Разработка стратегии</h3>
                 <p class="approach-card__text">
-                    Создаем пошаговый путь, понятный каждому. Технологии, которые работают на вас с первого дня внедрения.
+                    Формируем понятный и эффективный план внедрения, где каждая технология работает на результат.
                 </p>
                 <div class="approach-card__footer">
-                    <span>Индивидуальный план</span>
+                    <span>Чёткая система действий</span>
                 </div>
             </div>
 
@@ -132,12 +136,12 @@
                 <div class="approach-card__icon">
                     <i data-lucide="trending-up"></i>
                 </div>
-                <h3 class="approach-card__title">Масштабирование</h3>
+                <h3 class="approach-card__title">Рост и масштабирование</h3>
                 <p class="approach-card__text">
-                    Экспертная поддержка на всех этапах. Мы расширяем горизонты проекта, обеспечивая стабильный и быстрый рост.
+                    Поддерживаем и развиваем проект, обеспечивая стабильное масштабирование и усиление позиций на рынке.
                 </p>
                 <div class="approach-card__footer">
-                    <span>Проверенный партнер</span>
+                    <span>Долгосрочный результат</span>
                 </div>
             </div>
         </div>
